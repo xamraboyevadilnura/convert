@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #43e97b, #38f9d7); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.conv { background: #fff; padding: 30px; border-radius: 15px; width: 450px; }
+.conv h1 { color: #43e97b; margin-bottom: 15px; }
+.conv textarea { width: 100%; height: 80px; padding: 10px; border: 2px solid #ddd; border-radius: 10px; font-size: 16px; margin-bottom: 10px; }
+.conv button { width: 100%; padding: 12px; background: #43e97b; color: #fff; border: none; border-radius: 8px; cursor: pointer; }
+#result { margin-top: 15px; background: #f5f5f5; padding: 15px; border-radius: 10px; word-break: break-all; }
